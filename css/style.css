@@ -1,0 +1,48 @@
+*{ box-sizing: ;
+    margin: 0;
+   padding: 0;
+}
+h4{
+
+text-align: center;
+font-family: Arial, Helvetica, sans-serif;
+}
+p{
+
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: small;
+}
+.parent{
+margin: 0 auto;
+width: fit-content;
+
+
+.new{ width: 350px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: hwb(56 64% 9%);
+    padding: 10px;
+    display: inline-block;
+   
+}
+.green{ 
+    background-color: aquamarine;
+}
+.blue{
+    background-color:hwb(56 64% 9%) ;
+   width: 250;
+}
+.red{
+
+    }
+
+
+ span{
+    font-size: large;
+    color: red;
+}
+
+span del {
+ font-size: small;
+    color:#666666;
+}
